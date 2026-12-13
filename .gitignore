@@ -1,0 +1,7 @@
+.build/
+.swiftpm/
+H3VR2Tool.app/
+*.zip
+.DS_Store
+CLAUDE.local.md
+__pycache__/

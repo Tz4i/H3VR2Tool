@@ -1,0 +1,1136 @@
+{
+ "_about": "Real-world placeholder photos for items. src: wp:<English Wikipedia title> (its free lead image) or File:<Commons file>. tag: exact = that product, generic = the right kind of thing, none = no image. Build with tools/fetch_item_images.py.",
+ "items": {
+  "AK74": {
+   "src": "wp:AK-74",
+   "tag": "exact"
+  },
+  "AK74Magazine_545x39_Plum30rd": {
+   "src": "File:Bakelite AK magazines.jpg",
+   "tag": "generic",
+   "note": "bakelite AK magazines"
+  },
+  "AKM": {
+   "src": "wp:AKM",
+   "tag": "exact"
+  },
+  "AKMagazine_762x39_Bakelite40rd": {
+   "src": "File:Bakelite AK magazines.jpg",
+   "tag": "generic",
+   "note": "bakelite AK magazines"
+  },
+  "AKMagazine_762x39_Stamped30rd": {
+   "src": "File:Bakelite AK magazines.jpg",
+   "tag": "generic",
+   "note": "bakelite AK magazines"
+  },
+  "Adapter_ContenderG2Rail": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "Adapter_HandleRailFlat": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "Adapter_HandleRailGoose": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "Adapter_RSRRailAdapter_1913Rail": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "Adapter_SVDUniversal_RSR303M": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "AmmoBox": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "BayonetMosin": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "Bayonet_Sterling": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "Blondie": {
+   "src": null,
+   "tag": "none",
+   "note": "game item, no real-world counterpart"
+  },
+  "C601Bayonet": {
+   "src": "wp:M9 bayonet",
+   "tag": "generic",
+   "note": "an M9-style bayonet"
+  },
+  "C7Bayonet": {
+   "src": "File:C7 Bayonet.jpg",
+   "tag": "exact"
+  },
+  "CANBayonet": {
+   "src": "wp:M9 bayonet",
+   "tag": "generic",
+   "note": "an M9-style bayonet"
+  },
+  "COP357Derringer": {
+   "src": "wp:COP .357 Derringer",
+   "tag": "exact"
+  },
+  "CoachGun12g": {
+   "src": "File:Stoeger-Coach-Gun.jpg",
+   "tag": "generic"
+  },
+  "ContenderG2": {
+   "src": "wp:Thompson/Center Contender",
+   "tag": "generic",
+   "note": "original Contender, not the G2"
+  },
+  "ContenderG2_223": {
+   "src": "wp:Thompson/Center Contender",
+   "tag": "generic",
+   "note": "original Contender, not the G2"
+  },
+  "ContenderG2_22LR": {
+   "src": "wp:Thompson/Center Contender",
+   "tag": "generic",
+   "note": "original Contender, not the G2"
+  },
+  "Decoration_CQSlingMount": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "Decoration_GunNut": {
+   "src": null,
+   "tag": "none",
+   "note": "game item, no real-world counterpart"
+  },
+  "Decoration_KRailCover_11Rib": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "Decoration_KRailCover_2Rib": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "Decoration_KRailCover_4Rib": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "Decoration_KRailCover_5Rib": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "Decoration_KRailCover_6Rib": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "Decoration_KRailCover_9Rib": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "Decoration_RailCharm_Handgrenade": {
+   "src": null,
+   "tag": "none",
+   "note": "game item, no real-world counterpart"
+  },
+  "Decoration_RailCharm_Horseshoe": {
+   "src": null,
+   "tag": "none",
+   "note": "game item, no real-world counterpart"
+  },
+  "Decoration_RailCharm_Hotdog": {
+   "src": null,
+   "tag": "none",
+   "note": "game item, no real-world counterpart"
+  },
+  "Decoration_RailCharm_Lemon": {
+   "src": null,
+   "tag": "none",
+   "note": "game item, no real-world counterpart"
+  },
+  "DoubleDownDerringer": {
+   "src": "wp:Remington Model 95",
+   "tag": "generic",
+   "note": "real model unknown; a classic two-barrel derringer"
+  },
+  "EG2000FBayonet": {
+   "src": "wp:M9 bayonet",
+   "tag": "generic",
+   "note": "an M9-style bayonet"
+  },
+  "Flagtachment": {
+   "src": null,
+   "tag": "none",
+   "note": "game item, no real-world counterpart"
+  },
+  "Foregrip_Banana": {
+   "src": null,
+   "tag": "none",
+   "note": "game item, no real-world counterpart"
+  },
+  "Foregrip_KVertForegrip": {
+   "src": "wp:Vertical forward grip",
+   "tag": "generic"
+  },
+  "Foregrip_MLGAirhorn": {
+   "src": null,
+   "tag": "none",
+   "note": "game item, no real-world counterpart"
+  },
+  "Foregrip_MPAngledForegrip": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "Foregrip_Mk46": {
+   "src": "wp:Vertical forward grip",
+   "tag": "generic"
+  },
+  "Foregrip_Mk46_Tan": {
+   "src": "wp:Vertical forward grip",
+   "tag": "generic"
+  },
+  "Foregrip_Mk46k": {
+   "src": "wp:Vertical forward grip",
+   "tag": "generic"
+  },
+  "Foregrip_Mk46k_Tan": {
+   "src": "wp:Vertical forward grip",
+   "tag": "generic"
+  },
+  "Foregrip_Shift": {
+   "src": "wp:Vertical forward grip",
+   "tag": "generic"
+  },
+  "G17Gen3": {
+   "src": "wp:Glock",
+   "tag": "exact"
+  },
+  "G22Gen3": {
+   "src": "File:Glock 22 Gen 3.JPG",
+   "tag": "exact"
+  },
+  "G31Gen3": {
+   "src": "wp:Glock",
+   "tag": "generic",
+   "note": "Glock 17"
+  },
+  "GPistol_357SIG_15rd_Magazine": {
+   "src": "File:Glock 17 magazine.JPG",
+   "tag": "generic"
+  },
+  "GPistol_40SW_15rd_Magazine": {
+   "src": "File:Glock 17 magazine.JPG",
+   "tag": "generic"
+  },
+  "GPistol_9mm_17rd_Magazine": {
+   "src": "File:Glock 17 magazine.JPG",
+   "tag": "exact"
+  },
+  "HPoint380": {
+   "src": "wp:Hi-Point CF-380",
+   "tag": "exact"
+  },
+  "HPoint380Tactical": {
+   "src": "wp:Hi-Point CF-380",
+   "tag": "generic"
+  },
+  "HPoint380_Magazine_10rd": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "HS22Derringer": {
+   "src": "wp:High Standard Derringer",
+   "tag": "exact"
+  },
+  "IronSight_A4CarryHandle": {
+   "src": "File:M16 upper right.jpg",
+   "tag": "generic",
+   "note": "M16 carry handle"
+  },
+  "IronSight_AntiAircraft_Front": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "IronSight_AntiAircraft_Rear": {
+   "src": "File:M16A2 rear sight in front side P1010034.JPG",
+   "tag": "generic",
+   "note": "M16A2 rear sight"
+  },
+  "IronSight_K300RearSight": {
+   "src": "File:M16A2 rear sight in front side P1010034.JPG",
+   "tag": "generic",
+   "note": "M16A2 rear sight"
+  },
+  "IronSight_K600RearSight": {
+   "src": "File:M16A2 rear sight in front side P1010034.JPG",
+   "tag": "generic",
+   "note": "M16A2 rear sight"
+  },
+  "IronSight_KFrontSight": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "IronSight_KMicro300RearSight": {
+   "src": "File:M16A2 rear sight in front side P1010034.JPG",
+   "tag": "generic",
+   "note": "M16A2 rear sight"
+  },
+  "IronSight_KMicro600RearSight": {
+   "src": "File:M16A2 rear sight in front side P1010034.JPG",
+   "tag": "generic",
+   "note": "M16A2 rear sight"
+  },
+  "IronSight_KMicroFrontSight": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "IronSight_LM8FrontSight": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "IronSight_LM8RearSight": {
+   "src": "File:M16A2 rear sight in front side P1010034.JPG",
+   "tag": "generic",
+   "note": "M16A2 rear sight"
+  },
+  "IronSight_MTRearSight": {
+   "src": "File:M16A2 rear sight in front side P1010034.JPG",
+   "tag": "generic",
+   "note": "M16A2 rear sight"
+  },
+  "IronSight_ScorpionFrontSight": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "IronSight_ScorpionLPAFrontSight": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "IronSight_ScorpionLPARearSight": {
+   "src": "File:M16A2 rear sight in front side P1010034.JPG",
+   "tag": "generic",
+   "note": "M16A2 rear sight"
+  },
+  "IronSight_ScorpionRearSight": {
+   "src": "File:M16A2 rear sight in front side P1010034.JPG",
+   "tag": "generic",
+   "note": "M16A2 rear sight"
+  },
+  "K77Bayonet": {
+   "src": "wp:M9 bayonet",
+   "tag": "generic",
+   "note": "an M9-style bayonet"
+  },
+  "LancasterPistol": {
+   "src": "wp:Lancaster pistol",
+   "tag": "exact"
+  },
+  "Laser_Bask": {
+   "src": "File:AN PEQ-15 blk.png",
+   "tag": "generic",
+   "note": "AN/PEQ-15"
+  },
+  "Laser_CTracer": {
+   "src": "File:AN PEQ-15 blk.png",
+   "tag": "generic",
+   "note": "AN/PEQ-15"
+  },
+  "Laser_Nstar": {
+   "src": "File:AN PEQ-15 blk.png",
+   "tag": "generic",
+   "note": "AN/PEQ-15"
+  },
+  "Laser_NstarSlim": {
+   "src": "File:AN PEQ-15 blk.png",
+   "tag": "generic",
+   "note": "AN/PEQ-15"
+  },
+  "Laser_OZLaser": {
+   "src": "File:AN PEQ-15 blk.png",
+   "tag": "generic",
+   "note": "AN/PEQ-15"
+  },
+  "M1911A1": {
+   "src": "wp:M1911 pistol",
+   "tag": "exact"
+  },
+  "M1911A1Longflopper": {
+   "src": "wp:M1911 pistol",
+   "tag": "generic"
+  },
+  "M1911A1_7rd_Magazine": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "M1911_8rd_Magazine": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "M24A1": {
+   "src": "wp:M24 sniper weapon system",
+   "tag": "exact"
+  },
+  "M24A2": {
+   "src": "wp:M24 sniper weapon system",
+   "tag": "generic"
+  },
+  "M4A1": {
+   "src": "wp:M4 carbine",
+   "tag": "exact"
+  },
+  "M7Bayonet": {
+   "src": "wp:M7 bayonet",
+   "tag": "exact"
+  },
+  "M9Bayonet": {
+   "src": "wp:M9 bayonet",
+   "tag": "exact"
+  },
+  "M9BayonetBlack": {
+   "src": "wp:M9 bayonet",
+   "tag": "generic",
+   "note": "an M9-style bayonet"
+  },
+  "Magazine_M24A2": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "Magazine_PMWindow_30rd": {
+   "src": "wp:STANAG magazine",
+   "tag": "generic"
+  },
+  "MapR": {
+   "src": null,
+   "tag": "none",
+   "note": "game item, no real-world counterpart"
+  },
+  "MartiniHenry": {
+   "src": "wp:Martini–Henry",
+   "tag": "exact"
+  },
+  "MeatContainer_Small": {
+   "src": null,
+   "tag": "none",
+   "note": "game item, no real-world counterpart"
+  },
+  "MetalContainer_Small": {
+   "src": null,
+   "tag": "none",
+   "note": "game item, no real-world counterpart"
+  },
+  "Model37": {
+   "src": "File:Ithaca 37.jpg",
+   "tag": "exact"
+  },
+  "Model37_Extended": {
+   "src": "File:Ithaca 37.jpg",
+   "tag": "generic"
+  },
+  "Model37_Stakeout": {
+   "src": "File:Ithaca 37.jpg",
+   "tag": "generic"
+  },
+  "Model442Revolver": {
+   "src": "File:S&W442 JC.jpg",
+   "tag": "exact"
+  },
+  "Model6Derringer": {
+   "src": "wp:Remington Model 95",
+   "tag": "generic",
+   "note": "real model unknown; a classic two-barrel derringer"
+  },
+  "Model95Derringer": {
+   "src": "wp:Remington Model 95",
+   "tag": "exact"
+  },
+  "Modern1911": {
+   "src": "wp:M1911 pistol",
+   "tag": "generic"
+  },
+  "Module_CHIP": {
+   "src": null,
+   "tag": "none",
+   "note": "game item, no real-world counterpart"
+  },
+  "Mosin9130": {
+   "src": "wp:Mosin–Nagant",
+   "tag": "generic",
+   "note": "no PU scope in the photo"
+  },
+  "MountACOGMini_Microprism": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "MountACOGMini_MicroprismSpacer": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "MountACOGMini_MicroprismSpacerCantilever": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "MountACOG_Rail": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "MountAMicro_Spacer30mm": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "MountAMicro_Spacer39mm": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "MountAMicro_Standard": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "MountRMR_ACOG35": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "MountRMR_GhostDR": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "MountRMR_HighMount": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "MountRMR_LowMount": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "MountRMR_SLMount": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "MustardContainer_Small": {
+   "src": null,
+   "tag": "none",
+   "note": "game item, no real-world counterpart"
+  },
+  "MuzzleDevice_A2FlashHider": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found (lead images showed muzzle flash or plastic caps)"
+  },
+  "MuzzleDevice_B51FlashHider": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found (lead images showed muzzle flash or plastic caps)"
+  },
+  "MuzzleDevice_KM4FlashHider": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found (lead images showed muzzle flash or plastic caps)"
+  },
+  "MuzzleDevice_NarrowThreadProtector": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found (lead images showed muzzle flash or plastic caps)"
+  },
+  "MuzzleDevice_S4ProngFlashHider": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found (lead images showed muzzle flash or plastic caps)"
+  },
+  "MuzzleDevice_SMBrake": {
+   "src": "File:Muzzle brake (disassembled) for .358-378 RG.jpg",
+   "tag": "generic",
+   "note": "a rifle muzzle brake"
+  },
+  "NagantM1877": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "OperatorLightRig": {
+   "src": "File:ModularTacticalVest.jpg",
+   "tag": "generic",
+   "note": "a modular tactical vest"
+  },
+  "P90Magazine": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "P90_Tactical": {
+   "src": "wp:FN P90",
+   "tag": "generic"
+  },
+  "P90_USG": {
+   "src": "wp:FN P90",
+   "tag": "generic"
+  },
+  "PK1Derringer": {
+   "src": "wp:Remington Model 95",
+   "tag": "generic",
+   "note": "real model unknown; a classic two-barrel derringer"
+  },
+  "PPC": {
+   "src": "wp:Walther PP",
+   "tag": "generic",
+   "note": "Walther PP family"
+  },
+  "PPC_Magazine": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "PowerupCapsule_Health": {
+   "src": null,
+   "tag": "none",
+   "note": "game item, no real-world counterpart"
+  },
+  "PowerupCapsule_Slowmo": {
+   "src": null,
+   "tag": "none",
+   "note": "game item, no real-world counterpart"
+  },
+  "PythonRevolver": {
+   "src": "wp:Colt Python",
+   "tag": "exact"
+  },
+  "QuadrupleTap": {
+   "src": null,
+   "tag": "none",
+   "note": "game item, no real-world counterpart"
+  },
+  "R1022Classic": {
+   "src": "File:Ruger-1022.jpg",
+   "tag": "exact"
+  },
+  "R1022Classic_TopRail": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "R1022Tactical": {
+   "src": "File:Ruger-10-22-rifle--Police-OpenDay-005.jpg",
+   "tag": "generic"
+  },
+  "R1022_Magazine_25rd": {
+   "src": "File:Mitch Barrie - flickr - Ruger 10 22 10 round magazines.jpg",
+   "tag": "generic",
+   "note": "10/22 rotary magazines"
+  },
+  "RailAngled_LowDouble": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "RailAngled_LowSingle": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "RailAngled_TallDouble": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "RailAngled_TallSingle": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "RailExtender_AxisShift": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "RailExtender_AxisTilt": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "RailExtender_AxisTiltDoubleSided": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "RailExtender_AxisTiltForward": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "RailExtender_Long": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "RailExtender_Short": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "Reflex_ClassicHolosight": {
+   "src": "File:Reticle View.jpg",
+   "tag": "generic",
+   "note": "an EOTech holographic sight"
+  },
+  "Reflex_EXP3": {
+   "src": "File:Reticle View.jpg",
+   "tag": "generic",
+   "note": "an EOTech holographic sight"
+  },
+  "Reflex_H507C": {
+   "src": "File:Red Dot Sight \"Docter Sight 3\".jpg",
+   "tag": "generic",
+   "note": "a mini red dot"
+  },
+  "Reflex_H510C": {
+   "src": "File:Red Dot Sight \"Docter Sight 3\".jpg",
+   "tag": "generic",
+   "note": "a mini red dot"
+  },
+  "Reflex_MegadotPanner": {
+   "src": "File:Red Dot Sight \"Docter Sight 3\".jpg",
+   "tag": "generic",
+   "note": "a mini red dot"
+  },
+  "Reflex_MicroT2": {
+   "src": "File:Aimpoint Micro T-2.jpg",
+   "tag": "exact"
+  },
+  "Reflex_RMR": {
+   "src": "File:Trijicon RMR Pistol Optic on S&W Gun - Smith and Wesson M&P 2.0 Handgun.jpg",
+   "tag": "exact"
+  },
+  "Reflex_S2Sight": {
+   "src": "File:Red Dot Sight \"Docter Sight 3\".jpg",
+   "tag": "generic",
+   "note": "a mini red dot"
+  },
+  "Reflex_SRO": {
+   "src": "File:Red Dot Sight \"Docter Sight 3\".jpg",
+   "tag": "generic",
+   "note": "a mini red dot"
+  },
+  "Reflex_SeeMoreRailroad": {
+   "src": "File:Red Dot Sight \"Docter Sight 3\".jpg",
+   "tag": "generic",
+   "note": "a mini red dot"
+  },
+  "Riser_KRailRiserHigh": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "Riser_QuickRiser": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "Riser_UTRiserShort": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "RollingBlock1867Pistol": {
+   "src": "File:Remington 1871 Pistol.JPG",
+   "tag": "generic",
+   "note": "Remington 1871 rolling block pistol"
+  },
+  "RollingBlockCreedmoor": {
+   "src": "wp:Remington Rolling Block rifle",
+   "tag": "generic"
+  },
+  "RollingBlockRifle8x50": {
+   "src": "wp:Remington Rolling Block rifle",
+   "tag": "generic"
+  },
+  "Round_12GA_1_75_No4Buck": {
+   "src": "File:12gaugeshotgunshell.jpg",
+   "tag": "generic",
+   "note": "a 12 gauge shell"
+  },
+  "Round_12GA_2_75_00Buck": {
+   "src": "File:12gaugeshotgunshell.jpg",
+   "tag": "generic",
+   "note": "a 12 gauge shell"
+  },
+  "Round_12GA_2_75_LeadRoundSlug": {
+   "src": "File:12gaugeshotgunshell.jpg",
+   "tag": "generic",
+   "note": "a 12 gauge shell"
+  },
+  "Round_20GA_2_75_00Buck": {
+   "src": "wp:20-gauge shotgun",
+   "tag": "generic"
+  },
+  "Round_20GA_2_75_No3Buck": {
+   "src": "wp:20-gauge shotgun",
+   "tag": "generic"
+  },
+  "Round_22LR_CPRN_40gr": {
+   "src": "wp:.22 Long Rifle",
+   "tag": "generic"
+  },
+  "Round_22LR_StandardVelocity40grLRN": {
+   "src": "wp:.22 Long Rifle",
+   "tag": "generic"
+  },
+  "Round_22Short_LRN": {
+   "src": "wp:.22 Short",
+   "tag": "generic"
+  },
+  "Round_22WMR_FMJ_40gr": {
+   "src": "wp:.22 Winchester Magnum Rimfire",
+   "tag": "generic"
+  },
+  "Round_32ACP_FMJ_71gr": {
+   "src": "wp:.32 ACP",
+   "tag": "generic"
+  },
+  "Round_357Magnum_JSP_158gr": {
+   "src": "wp:.357 Magnum",
+   "tag": "generic"
+  },
+  "Round_357SIG_FMJ_125gr": {
+   "src": "wp:.357 SIG",
+   "tag": "generic"
+  },
+  "Round_380ACP_FMJ_95gr": {
+   "src": "wp:.380 ACP",
+   "tag": "generic"
+  },
+  "Round_38Special_JHP_125gr": {
+   "src": "wp:.38 Special",
+   "tag": "generic"
+  },
+  "Round_40SW_FMJ_180gr": {
+   "src": "wp:.40 S&W",
+   "tag": "generic"
+  },
+  "Round_41Short_Lead": {
+   "src": "wp:.41 Short",
+   "tag": "generic"
+  },
+  "Round_455Webley_LRN_MkII": {
+   "src": "wp:.455 Webley",
+   "tag": "generic"
+  },
+  "Round_45ACP_FMJ_M1911": {
+   "src": "wp:.45 ACP",
+   "tag": "generic"
+  },
+  "Round_45_70Govt_JHP_300gr": {
+   "src": "wp:.45-70",
+   "tag": "generic"
+  },
+  "Round_45_70Govt_LRNFP": {
+   "src": "wp:.45-70",
+   "tag": "generic"
+  },
+  "Round_45_70Govt_WFN_730gr_Subsonic": {
+   "src": "wp:.45-70",
+   "tag": "generic"
+  },
+  "Round_50RemingtonBlackPowder_LRN_M1868": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "Round_545x39mm_FMJ_7N6_PS": {
+   "src": "File:Cartridge 5.45x39mm M74 CC BY-SA by Grasyl.jpg",
+   "tag": "generic"
+  },
+  "Round_556x45mm_FMJ_M193": {
+   "src": "wp:5.56×45mm NATO",
+   "tag": "generic"
+  },
+  "Round_556x45mm_FMJ_M855": {
+   "src": "wp:5.56×45mm NATO",
+   "tag": "generic"
+  },
+  "Round_577_450MartiniHenry_LRN_Mk2": {
+   "src": "wp:.577/450 Martini–Henry",
+   "tag": "generic"
+  },
+  "Round_57x28_AP_SS190": {
+   "src": "wp:FN 5.7×28mm",
+   "tag": "generic"
+  },
+  "Round_762x39mm_FMJ_PS": {
+   "src": "wp:7.62×39mm",
+   "tag": "generic"
+  },
+  "Round_762x39mm_Frangible": {
+   "src": "wp:7.62×39mm",
+   "tag": "generic"
+  },
+  "Round_762x51mm_AP_M993": {
+   "src": "wp:7.62×51mm NATO",
+   "tag": "generic"
+  },
+  "Round_762x51mm_FMJ_M118LR": {
+   "src": "wp:7.62×51mm NATO",
+   "tag": "generic"
+  },
+  "Round_762x51mm_FMJ_M80": {
+   "src": "wp:7.62×51mm NATO",
+   "tag": "generic"
+  },
+  "Round_762x51mm_Frangible": {
+   "src": "wp:7.62×51mm NATO",
+   "tag": "generic"
+  },
+  "Round_762x54mmR_FMJ_PS": {
+   "src": "wp:7.62×54mmR",
+   "tag": "generic"
+  },
+  "Round_8x50mmR_FMJ_BalleM": {
+   "src": "wp:8×50mmR Lebel",
+   "tag": "generic"
+  },
+  "Round_9mmBelgian_LRN": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "Round_9x19mm_FMJ_115gr": {
+   "src": "wp:9×19mm Parabellum",
+   "tag": "generic"
+  },
+  "RustedHorseshoe": {
+   "src": "wp:Horseshoe",
+   "tag": "generic"
+  },
+  "S2000": {
+   "src": "wp:Kel-Tec SUB-2000",
+   "tag": "exact"
+  },
+  "S9RDerringer": {
+   "src": "wp:Remington Model 95",
+   "tag": "generic",
+   "note": "real model unknown; a classic two-barrel derringer"
+  },
+  "SCARH": {
+   "src": "wp:FN SCAR",
+   "tag": "exact"
+  },
+  "SCARH_CQC": {
+   "src": "wp:FN SCAR",
+   "tag": "generic"
+  },
+  "SCARH_Magazine20rd": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "SCARL": {
+   "src": "wp:FN SCAR",
+   "tag": "exact"
+  },
+  "SCARL_CQC": {
+   "src": "wp:FN SCAR",
+   "tag": "generic"
+  },
+  "Scope_1xMicroprism": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "Scope_3xMicroprism": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "Scope_ACOGTA31": {
+   "src": "wp:Advanced Combat Optical Gunsight",
+   "tag": "exact"
+  },
+  "Scope_GhostDR_1_4x": {
+   "src": "File:Elcan SpecterDR 1-4x.jpg",
+   "tag": "exact",
+   "note": "ELCAN SpecterDR"
+  },
+  "Scope_MosinPU": {
+   "src": "wp:PU scope",
+   "tag": "exact"
+  },
+  "Scope_VRZ_1_6x24mm": {
+   "src": "File:SU-300 PVS Vortex Razor HD Gen II-E 1-6x.jpg",
+   "tag": "exact",
+   "note": "Vortex Razor HD Gen II-E 1-6x24"
+  },
+  "Scope_VRZ_6_36x56mm": {
+   "src": "File:SU-300 PVS Vortex Razor HD Gen II-E 1-6x.jpg",
+   "tag": "generic",
+   "note": "the 1-6x24 Razor"
+  },
+  "SecCard_L1": {
+   "src": null,
+   "tag": "none",
+   "note": "game item, no real-world counterpart"
+  },
+  "SharpsPepperbox": {
+   "src": "File:Sharps 22 Pepperbox.jpg",
+   "tag": "exact"
+  },
+  "Speedloader_SLV_357_38_6round": {
+   "src": "File:Speed loader.jpg",
+   "tag": "generic"
+  },
+  "SterlingMk4": {
+   "src": "wp:Sterling submachine gun",
+   "tag": "exact"
+  },
+  "SterlingMk5": {
+   "src": "wp:Sterling submachine gun",
+   "tag": "generic"
+  },
+  "SterlingMk7": {
+   "src": "wp:Sterling submachine gun",
+   "tag": "generic"
+  },
+  "SterlingStandardMagazine": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "StripperClip_Mosin": {
+   "src": "File:Mosin ammo clip.JPG",
+   "tag": "exact"
+  },
+  "Suppressor_KNT4": {
+   "src": "wp:Suppressor",
+   "tag": "generic"
+  },
+  "Suppressor_KNT4_Tan": {
+   "src": "wp:Suppressor",
+   "tag": "generic"
+  },
+  "Suppressor_Magma45": {
+   "src": "wp:Suppressor",
+   "tag": "generic"
+  },
+  "Suppressor_Magma45K": {
+   "src": "wp:Suppressor",
+   "tag": "generic"
+  },
+  "Suppressor_OilFilter": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "Suppressor_PBS1": {
+   "src": "wp:Suppressor",
+   "tag": "generic"
+  },
+  "Suppressor_R2": {
+   "src": "wp:Suppressor",
+   "tag": "generic"
+  },
+  "Suppressor_SRC": {
+   "src": "wp:Suppressor",
+   "tag": "generic"
+  },
+  "Suppressor_SRC_Tan": {
+   "src": "wp:Suppressor",
+   "tag": "generic"
+  },
+  "Suppressor_Sol22": {
+   "src": "wp:Suppressor",
+   "tag": "generic"
+  },
+  "Suppressor_Vittra12_10inch": {
+   "src": "wp:Suppressor",
+   "tag": "generic"
+  },
+  "ThrowbackSingleShotgun_12Gauge": {
+   "src": "File:Investarm, caliber .410.jpg",
+   "tag": "generic",
+   "note": "a single-shot break-action .410"
+  },
+  "ThrowbackSingleShotgun_20Gauge": {
+   "src": "File:Investarm, caliber .410.jpg",
+   "tag": "generic",
+   "note": "a single-shot break-action .410"
+  },
+  "Trapdoor1884": {
+   "src": "File:SpringfieldM1884.jpg",
+   "tag": "exact"
+  },
+  "USAS12": {
+   "src": "wp:Daewoo USAS-12",
+   "tag": "exact"
+  },
+  "USAS12_DrumMagazine": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "USMCBayonet": {
+   "src": "File:OKC-3S bayonet Ontario.jpg",
+   "tag": "exact",
+   "note": "Ontario OKC-3S"
+  },
+  "Vz61Skorpion": {
+   "src": "wp:Škorpion vz. 61",
+   "tag": "exact"
+  },
+  "Vz61Skorpion_Magazine_20rd": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "Vz68Skorpion": {
+   "src": "wp:Škorpion vz. 61",
+   "tag": "generic"
+  },
+  "Vz68Skorpion_Magazine_30rd": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  },
+  "VzSkorpionFrontRail": {
+   "src": null,
+   "tag": "none",
+   "note": "real item, no good free photo found"
+  }
+ }
+}

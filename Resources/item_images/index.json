@@ -1,0 +1,634 @@
+{
+ "AK74": {
+  "image": "Ak74l_c4103e.png",
+  "tag": "exact"
+ },
+ "AK74Magazine_545x39_Plum30rd": {
+  "image": "Bakelite_AK_magazines_4204e7.jpg",
+  "tag": "generic"
+ },
+ "AKM": {
+  "image": "AKM_automatkarbin_Ryssland_7_62x39mm_Arm_d13782.png",
+  "tag": "exact"
+ },
+ "AKMagazine_762x39_Bakelite40rd": {
+  "image": "Bakelite_AK_magazines_4204e7.jpg",
+  "tag": "generic"
+ },
+ "AKMagazine_762x39_Stamped30rd": {
+  "image": "Bakelite_AK_magazines_4204e7.jpg",
+  "tag": "generic"
+ },
+ "C601Bayonet": {
+  "image": "US_Military_M9_Bayonet_a6bd5d.jpg",
+  "tag": "generic"
+ },
+ "C7Bayonet": {
+  "image": "C7_Bayonet_fedfcb.jpg",
+  "tag": "exact"
+ },
+ "CANBayonet": {
+  "image": "US_Military_M9_Bayonet_a6bd5d.jpg",
+  "tag": "generic"
+ },
+ "COP357Derringer": {
+  "image": "COP_357_60645e.jpg",
+  "tag": "exact"
+ },
+ "CoachGun12g": {
+  "image": "Stoeger_Coach_Gun_34788a.jpg",
+  "tag": "generic"
+ },
+ "ContenderG2": {
+  "image": "Thompson_Center_Contender_6ba610.jpg",
+  "tag": "generic"
+ },
+ "ContenderG2_223": {
+  "image": "Thompson_Center_Contender_6ba610.jpg",
+  "tag": "generic"
+ },
+ "ContenderG2_22LR": {
+  "image": "Thompson_Center_Contender_6ba610.jpg",
+  "tag": "generic"
+ },
+ "DoubleDownDerringer": {
+  "image": "Remington_Double_Deringer_2555c7.jpg",
+  "tag": "generic"
+ },
+ "EG2000FBayonet": {
+  "image": "US_Military_M9_Bayonet_a6bd5d.jpg",
+  "tag": "generic"
+ },
+ "Foregrip_KVertForegrip": {
+  "image": "ISSC_MK22_22_Cal_Rifle_Picture_7_f7958d.jpg",
+  "tag": "generic"
+ },
+ "Foregrip_Mk46": {
+  "image": "ISSC_MK22_22_Cal_Rifle_Picture_7_f7958d.jpg",
+  "tag": "generic"
+ },
+ "Foregrip_Mk46_Tan": {
+  "image": "ISSC_MK22_22_Cal_Rifle_Picture_7_f7958d.jpg",
+  "tag": "generic"
+ },
+ "Foregrip_Mk46k": {
+  "image": "ISSC_MK22_22_Cal_Rifle_Picture_7_f7958d.jpg",
+  "tag": "generic"
+ },
+ "Foregrip_Mk46k_Tan": {
+  "image": "ISSC_MK22_22_Cal_Rifle_Picture_7_f7958d.jpg",
+  "tag": "generic"
+ },
+ "Foregrip_Shift": {
+  "image": "ISSC_MK22_22_Cal_Rifle_Picture_7_f7958d.jpg",
+  "tag": "generic"
+ },
+ "G17Gen3": {
+  "image": "Glock_17_6825676904_affafe.jpg",
+  "tag": "exact"
+ },
+ "G22Gen3": {
+  "image": "Glock_22_Gen_3_174c1e.jpg",
+  "tag": "exact"
+ },
+ "G31Gen3": {
+  "image": "Glock_17_6825676904_affafe.jpg",
+  "tag": "generic"
+ },
+ "GPistol_357SIG_15rd_Magazine": {
+  "image": "Glock_17_magazine_b8502f.jpg",
+  "tag": "generic"
+ },
+ "GPistol_40SW_15rd_Magazine": {
+  "image": "Glock_17_magazine_b8502f.jpg",
+  "tag": "generic"
+ },
+ "GPistol_9mm_17rd_Magazine": {
+  "image": "Glock_17_magazine_b8502f.jpg",
+  "tag": "exact"
+ },
+ "HPoint380": {
+  "image": "Hipoint1_eea725.jpg",
+  "tag": "exact"
+ },
+ "HPoint380Tactical": {
+  "image": "Hipoint1_eea725.jpg",
+  "tag": "generic"
+ },
+ "HS22Derringer": {
+  "image": "Hi_Standard_D_100_Revolver_NMAH_AHB2015q_3e3554.jpg",
+  "tag": "exact"
+ },
+ "IronSight_A4CarryHandle": {
+  "image": "M16_upper_right_2a3904.jpg",
+  "tag": "generic"
+ },
+ "IronSight_AntiAircraft_Rear": {
+  "image": "M16A2_rear_sight_in_front_side_P1010034_d6a64e.jpg",
+  "tag": "generic"
+ },
+ "IronSight_K300RearSight": {
+  "image": "M16A2_rear_sight_in_front_side_P1010034_d6a64e.jpg",
+  "tag": "generic"
+ },
+ "IronSight_K600RearSight": {
+  "image": "M16A2_rear_sight_in_front_side_P1010034_d6a64e.jpg",
+  "tag": "generic"
+ },
+ "IronSight_KMicro300RearSight": {
+  "image": "M16A2_rear_sight_in_front_side_P1010034_d6a64e.jpg",
+  "tag": "generic"
+ },
+ "IronSight_KMicro600RearSight": {
+  "image": "M16A2_rear_sight_in_front_side_P1010034_d6a64e.jpg",
+  "tag": "generic"
+ },
+ "IronSight_LM8RearSight": {
+  "image": "M16A2_rear_sight_in_front_side_P1010034_d6a64e.jpg",
+  "tag": "generic"
+ },
+ "IronSight_MTRearSight": {
+  "image": "M16A2_rear_sight_in_front_side_P1010034_d6a64e.jpg",
+  "tag": "generic"
+ },
+ "IronSight_ScorpionLPARearSight": {
+  "image": "M16A2_rear_sight_in_front_side_P1010034_d6a64e.jpg",
+  "tag": "generic"
+ },
+ "IronSight_ScorpionRearSight": {
+  "image": "M16A2_rear_sight_in_front_side_P1010034_d6a64e.jpg",
+  "tag": "generic"
+ },
+ "K77Bayonet": {
+  "image": "US_Military_M9_Bayonet_a6bd5d.jpg",
+  "tag": "generic"
+ },
+ "LancasterPistol": {
+  "image": "Lancaster_pepperbox_458c23.jpg",
+  "tag": "exact"
+ },
+ "Laser_Bask": {
+  "image": "AN_PEQ_15_blk_ef2fb2.jpg",
+  "tag": "generic"
+ },
+ "Laser_CTracer": {
+  "image": "AN_PEQ_15_blk_ef2fb2.jpg",
+  "tag": "generic"
+ },
+ "Laser_Nstar": {
+  "image": "AN_PEQ_15_blk_ef2fb2.jpg",
+  "tag": "generic"
+ },
+ "Laser_NstarSlim": {
+  "image": "AN_PEQ_15_blk_ef2fb2.jpg",
+  "tag": "generic"
+ },
+ "Laser_OZLaser": {
+  "image": "AN_PEQ_15_blk_ef2fb2.jpg",
+  "tag": "generic"
+ },
+ "M1911A1": {
+  "image": "M1911_and_M1911A1_pistols_4ed932.jpg",
+  "tag": "exact"
+ },
+ "M1911A1Longflopper": {
+  "image": "M1911_and_M1911A1_pistols_4ed932.jpg",
+  "tag": "generic"
+ },
+ "M24A1": {
+  "image": "M24_Sniper_Weapon_System_2afe38.png",
+  "tag": "exact"
+ },
+ "M24A2": {
+  "image": "M24_Sniper_Weapon_System_2afe38.png",
+  "tag": "generic"
+ },
+ "M4A1": {
+  "image": "PEO_M4_Carbine_RAS_M68_CCO_31c10e.png",
+  "tag": "exact"
+ },
+ "M7Bayonet": {
+  "image": "M7_Bayonet_M8A1_Sheath_MOD_efae71.jpg",
+  "tag": "exact"
+ },
+ "M9Bayonet": {
+  "image": "US_Military_M9_Bayonet_a6bd5d.jpg",
+  "tag": "exact"
+ },
+ "M9BayonetBlack": {
+  "image": "US_Military_M9_Bayonet_a6bd5d.jpg",
+  "tag": "generic"
+ },
+ "Magazine_PMWindow_30rd": {
+  "image": "Stanag_mags_4b133c.jpg",
+  "tag": "generic"
+ },
+ "MartiniHenry": {
+  "image": "Martini_Henry_m1871_England_AM_032017_2646d6.jpg",
+  "tag": "exact"
+ },
+ "Model37": {
+  "image": "Ithaca_37_4b7204.jpg",
+  "tag": "exact"
+ },
+ "Model37_Extended": {
+  "image": "Ithaca_37_4b7204.jpg",
+  "tag": "generic"
+ },
+ "Model37_Stakeout": {
+  "image": "Ithaca_37_4b7204.jpg",
+  "tag": "generic"
+ },
+ "Model442Revolver": {
+  "image": "S_W442_JC_b9e839.jpg",
+  "tag": "exact"
+ },
+ "Model6Derringer": {
+  "image": "Remington_Double_Deringer_2555c7.jpg",
+  "tag": "generic"
+ },
+ "Model95Derringer": {
+  "image": "Remington_Double_Deringer_2555c7.jpg",
+  "tag": "exact"
+ },
+ "Modern1911": {
+  "image": "M1911_and_M1911A1_pistols_4ed932.jpg",
+  "tag": "generic"
+ },
+ "Mosin9130": {
+  "image": "Mosin_remove_bg_4524ef.png",
+  "tag": "generic"
+ },
+ "MuzzleDevice_SMBrake": {
+  "image": "Muzzle_brake_disassembled_for_358_378_RG_d4c17d.jpg",
+  "tag": "generic"
+ },
+ "OperatorLightRig": {
+  "image": "ModularTacticalVest_a5a19c.jpg",
+  "tag": "generic"
+ },
+ "P90_Tactical": {
+  "image": "P90_Official_No_Bg_ec2492.png",
+  "tag": "generic"
+ },
+ "P90_USG": {
+  "image": "P90_Official_No_Bg_ec2492.png",
+  "tag": "generic"
+ },
+ "PK1Derringer": {
+  "image": "Remington_Double_Deringer_2555c7.jpg",
+  "tag": "generic"
+ },
+ "PPC": {
+  "image": "1972_Walther_PP_674e1b.jpg",
+  "tag": "generic"
+ },
+ "PythonRevolver": {
+  "image": "Colt_Python_8ba15a.jpg",
+  "tag": "exact"
+ },
+ "R1022Classic": {
+  "image": "Ruger_1022_2d1e4e.jpg",
+  "tag": "exact"
+ },
+ "R1022Tactical": {
+  "image": "Ruger_10_22_rifle_Police_OpenDay_005_62034d.jpg",
+  "tag": "generic"
+ },
+ "R1022_Magazine_25rd": {
+  "image": "Mitch_Barrie_flickr_Ruger_10_22_10_round_b503bb.jpg",
+  "tag": "generic"
+ },
+ "Reflex_ClassicHolosight": {
+  "image": "Reticle_View_b37b43.jpg",
+  "tag": "generic"
+ },
+ "Reflex_EXP3": {
+  "image": "Reticle_View_b37b43.jpg",
+  "tag": "generic"
+ },
+ "Reflex_H507C": {
+  "image": "Red_Dot_Sight_Docter_Sight_3_da161c.jpg",
+  "tag": "generic"
+ },
+ "Reflex_H510C": {
+  "image": "Red_Dot_Sight_Docter_Sight_3_da161c.jpg",
+  "tag": "generic"
+ },
+ "Reflex_MegadotPanner": {
+  "image": "Red_Dot_Sight_Docter_Sight_3_da161c.jpg",
+  "tag": "generic"
+ },
+ "Reflex_MicroT2": {
+  "image": "Aimpoint_Micro_T_2_822fd1.jpg",
+  "tag": "exact"
+ },
+ "Reflex_RMR": {
+  "image": "Trijicon_RMR_Pistol_Optic_on_S_W_Gun_Smi_84c843.jpg",
+  "tag": "exact"
+ },
+ "Reflex_S2Sight": {
+  "image": "Red_Dot_Sight_Docter_Sight_3_da161c.jpg",
+  "tag": "generic"
+ },
+ "Reflex_SRO": {
+  "image": "Red_Dot_Sight_Docter_Sight_3_da161c.jpg",
+  "tag": "generic"
+ },
+ "Reflex_SeeMoreRailroad": {
+  "image": "Red_Dot_Sight_Docter_Sight_3_da161c.jpg",
+  "tag": "generic"
+ },
+ "RollingBlock1867Pistol": {
+  "image": "Remington_1871_Pistol_130841.jpg",
+  "tag": "generic"
+ },
+ "RollingBlockCreedmoor": {
+  "image": "Gev_r_m_1867_Sverige_Remington_Arm_museu_0f4423.jpg",
+  "tag": "generic"
+ },
+ "RollingBlockRifle8x50": {
+  "image": "Gev_r_m_1867_Sverige_Remington_Arm_museu_0f4423.jpg",
+  "tag": "generic"
+ },
+ "Round_12GA_1_75_No4Buck": {
+  "image": "12gaugeshotgunshell_c6a8a9.jpg",
+  "tag": "generic"
+ },
+ "Round_12GA_2_75_00Buck": {
+  "image": "12gaugeshotgunshell_c6a8a9.jpg",
+  "tag": "generic"
+ },
+ "Round_12GA_2_75_LeadRoundSlug": {
+  "image": "12gaugeshotgunshell_c6a8a9.jpg",
+  "tag": "generic"
+ },
+ "Round_20GA_2_75_00Buck": {
+  "image": "20gaugeskeet_dfefee.jpg",
+  "tag": "generic"
+ },
+ "Round_20GA_2_75_No3Buck": {
+  "image": "20gaugeskeet_dfefee.jpg",
+  "tag": "generic"
+ },
+ "Round_22LR_CPRN_40gr": {
+  "image": "22_LR_52b95c.jpg",
+  "tag": "generic"
+ },
+ "Round_22LR_StandardVelocity40grLRN": {
+  "image": "22_LR_52b95c.jpg",
+  "tag": "generic"
+ },
+ "Round_22Short_LRN": {
+  "image": "22short22lr_c30680.jpg",
+  "tag": "generic"
+ },
+ "Round_22WMR_FMJ_40gr": {
+  "image": "22WMR_6dddeb.jpg",
+  "tag": "generic"
+ },
+ "Round_32ACP_FMJ_71gr": {
+  "image": "7_65x17_mm_Browning_ReconTanto_a008ed.jpg",
+  "tag": "generic"
+ },
+ "Round_357Magnum_JSP_158gr": {
+  "image": "357_Magnum_5da7fb.jpg",
+  "tag": "generic"
+ },
+ "Round_357SIG_FMJ_125gr": {
+  "image": "357_SIG_FMJ_SB_1_9db4f7.jpg",
+  "tag": "generic"
+ },
+ "Round_380ACP_FMJ_95gr": {
+  "image": "380_ACP_FMJ_SB_2_0fba48.jpg",
+  "tag": "generic"
+ },
+ "Round_38Special_JHP_125gr": {
+  "image": "38_Special_FMJ_SB_1_255b36.jpg",
+  "tag": "generic"
+ },
+ "Round_40SW_FMJ_180gr": {
+  "image": "40_S_W_FMJ_2_484cf3.jpg",
+  "tag": "generic"
+ },
+ "Round_41Short_Lead": {
+  "image": "41_Short_Rimfire_ammunition_box_b5abae.jpg",
+  "tag": "generic"
+ },
+ "Round_455Webley_LRN_MkII": {
+  "image": "455_Webley_Revolver_4dd958.jpg",
+  "tag": "generic"
+ },
+ "Round_45ACP_FMJ_M1911": {
+  "image": "Cartridge_45_ACP_CC_BY_SA_4_0_by_Grasyl_5827d4.jpg",
+  "tag": "generic"
+ },
+ "Round_45_70Govt_JHP_300gr": {
+  "image": "45_70_Sample_f582c6.jpg",
+  "tag": "generic"
+ },
+ "Round_45_70Govt_LRNFP": {
+  "image": "45_70_Sample_f582c6.jpg",
+  "tag": "generic"
+ },
+ "Round_45_70Govt_WFN_730gr_Subsonic": {
+  "image": "45_70_Sample_f582c6.jpg",
+  "tag": "generic"
+ },
+ "Round_545x39mm_FMJ_7N6_PS": {
+  "image": "Cartridge_5_45x39mm_M74_CC_BY_SA_by_Gras_dd79ab.jpg",
+  "tag": "generic"
+ },
+ "Round_556x45mm_FMJ_M193": {
+  "image": "GP90_13153a.jpg",
+  "tag": "generic"
+ },
+ "Round_556x45mm_FMJ_M855": {
+  "image": "GP90_13153a.jpg",
+  "tag": "generic"
+ },
+ "Round_577_450MartiniHenry_LRN_Mk2": {
+  "image": "Snider_Martini_Enfield_Cartridges_6af308.jpg",
+  "tag": "generic"
+ },
+ "Round_57x28_AP_SS190": {
+  "image": "57lineup_86306a.jpg",
+  "tag": "generic"
+ },
+ "Round_762x39mm_FMJ_PS": {
+  "image": "7_62x39_FMJ_1_1dc813.jpg",
+  "tag": "generic"
+ },
+ "Round_762x39mm_Frangible": {
+  "image": "7_62x39_FMJ_1_1dc813.jpg",
+  "tag": "generic"
+ },
+ "Round_762x51mm_AP_M993": {
+  "image": "7_62mm_G3_oder_MG3_5ccafd.jpg",
+  "tag": "generic"
+ },
+ "Round_762x51mm_FMJ_M118LR": {
+  "image": "7_62mm_G3_oder_MG3_5ccafd.jpg",
+  "tag": "generic"
+ },
+ "Round_762x51mm_FMJ_M80": {
+  "image": "7_62mm_G3_oder_MG3_5ccafd.jpg",
+  "tag": "generic"
+ },
+ "Round_762x51mm_Frangible": {
+  "image": "7_62mm_G3_oder_MG3_5ccafd.jpg",
+  "tag": "generic"
+ },
+ "Round_762x54mmR_FMJ_PS": {
+  "image": "76254Rvariety_b62f8a.jpg",
+  "tag": "generic"
+ },
+ "Round_8x50mmR_FMJ_BalleM": {
+  "image": "8mm_Lebel_Tarbes_01_76f4c0.jpg",
+  "tag": "generic"
+ },
+ "Round_9x19mm_FMJ_115gr": {
+  "image": "Pistol_calibre_cartridges_comparison_9x1_5f27ad.jpg",
+  "tag": "generic"
+ },
+ "RustedHorseshoe": {
+  "image": "Horseshoe_7e3e6d.jpg",
+  "tag": "generic"
+ },
+ "S2000": {
+  "image": "Kel_Tec_Sub_2000_41525896831_98fd52.jpg",
+  "tag": "exact"
+ },
+ "S9RDerringer": {
+  "image": "Remington_Double_Deringer_2555c7.jpg",
+  "tag": "generic"
+ },
+ "SCARH": {
+  "image": "FN_SCAR_L_and_SCAR_H_7e2b3e.png",
+  "tag": "exact"
+ },
+ "SCARH_CQC": {
+  "image": "FN_SCAR_L_and_SCAR_H_7e2b3e.png",
+  "tag": "generic"
+ },
+ "SCARL": {
+  "image": "FN_SCAR_L_and_SCAR_H_7e2b3e.png",
+  "tag": "exact"
+ },
+ "SCARL_CQC": {
+  "image": "FN_SCAR_L_and_SCAR_H_7e2b3e.png",
+  "tag": "generic"
+ },
+ "Scope_ACOGTA31": {
+  "image": "PEO_Trijicon_M150_RCO_f49c9e.jpg",
+  "tag": "exact"
+ },
+ "Scope_GhostDR_1_4x": {
+  "image": "Elcan_SpecterDR_1_4x_ac606a.jpg",
+  "tag": "exact"
+ },
+ "Scope_MosinPU": {
+  "image": "Celownik_optyczny_PU_fe25af.jpg",
+  "tag": "exact"
+ },
+ "Scope_VRZ_1_6x24mm": {
+  "image": "SU_300_PVS_Vortex_Razor_HD_Gen_II_E_1_6x_8a36f0.jpg",
+  "tag": "exact"
+ },
+ "Scope_VRZ_6_36x56mm": {
+  "image": "SU_300_PVS_Vortex_Razor_HD_Gen_II_E_1_6x_8a36f0.jpg",
+  "tag": "generic"
+ },
+ "SharpsPepperbox": {
+  "image": "Sharps_22_Pepperbox_e57f66.jpg",
+  "tag": "exact"
+ },
+ "Speedloader_SLV_357_38_6round": {
+  "image": "Speed_loader_197323.jpg",
+  "tag": "generic"
+ },
+ "SterlingMk4": {
+  "image": "Submachine_Gun_9mm_L2A3_Sterling_British_925869.jpg",
+  "tag": "exact"
+ },
+ "SterlingMk5": {
+  "image": "Submachine_Gun_9mm_L2A3_Sterling_British_925869.jpg",
+  "tag": "generic"
+ },
+ "SterlingMk7": {
+  "image": "Submachine_Gun_9mm_L2A3_Sterling_British_925869.jpg",
+  "tag": "generic"
+ },
+ "StripperClip_Mosin": {
+  "image": "Mosin_ammo_clip_e00e04.jpg",
+  "tag": "exact"
+ },
+ "Suppressor_KNT4": {
+  "image": "Suppressors_fc6ff1.jpg",
+  "tag": "generic"
+ },
+ "Suppressor_KNT4_Tan": {
+  "image": "Suppressors_fc6ff1.jpg",
+  "tag": "generic"
+ },
+ "Suppressor_Magma45": {
+  "image": "Suppressors_fc6ff1.jpg",
+  "tag": "generic"
+ },
+ "Suppressor_Magma45K": {
+  "image": "Suppressors_fc6ff1.jpg",
+  "tag": "generic"
+ },
+ "Suppressor_PBS1": {
+  "image": "Suppressors_fc6ff1.jpg",
+  "tag": "generic"
+ },
+ "Suppressor_R2": {
+  "image": "Suppressors_fc6ff1.jpg",
+  "tag": "generic"
+ },
+ "Suppressor_SRC": {
+  "image": "Suppressors_fc6ff1.jpg",
+  "tag": "generic"
+ },
+ "Suppressor_SRC_Tan": {
+  "image": "Suppressors_fc6ff1.jpg",
+  "tag": "generic"
+ },
+ "Suppressor_Sol22": {
+  "image": "Suppressors_fc6ff1.jpg",
+  "tag": "generic"
+ },
+ "Suppressor_Vittra12_10inch": {
+  "image": "Suppressors_fc6ff1.jpg",
+  "tag": "generic"
+ },
+ "ThrowbackSingleShotgun_12Gauge": {
+  "image": "Investarm_caliber_410_140eb1.jpg",
+  "tag": "generic"
+ },
+ "ThrowbackSingleShotgun_20Gauge": {
+  "image": "Investarm_caliber_410_140eb1.jpg",
+  "tag": "generic"
+ },
+ "Trapdoor1884": {
+  "image": "SpringfieldM1884_8b80f0.jpg",
+  "tag": "exact"
+ },
+ "USAS12": {
+  "image": "USAS12shotgun4104_0aec27.jpg",
+  "tag": "exact"
+ },
+ "USMCBayonet": {
+  "image": "OKC_3S_bayonet_Ontario_72ef53.jpg",
+  "tag": "exact"
+ },
+ "Vz61Skorpion": {
+  "image": "Sa_vz_61_korpion_f1e0c4.jpg",
+  "tag": "exact"
+ },
+ "Vz68Skorpion": {
+  "image": "Sa_vz_61_korpion_f1e0c4.jpg",
+  "tag": "generic"
+ }
+}
